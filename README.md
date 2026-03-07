@@ -243,6 +243,10 @@ Contributions are welcome! If you spot errors or know of relevant papers/tools, 
       *Daniel Rubin, Alex de Souza Costa, Manvitha Ponnapati, Joseph Jacobson* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2503.02058)
   , 2025
 
+  4. **RiboFlow: Conditional De Novo RNA Co-Design via Synergistic Flow Matching** `NeurIPS 2025`
+
+      *Runze Ma, Zhongyue Zhang, Zichen Wang, Chenqing Hua, Jiahua Rao, Zhuomin Zhou, Shuangjia Zheng* [![Paper](https://img.shields.io/badge/Paper-NeurIPS-8a2be2?style=flat-square)](https://arxiv.org/abs/2503.17007), 2025
+
 ### Whole-Genome
 
   1. **GeNOT: Entropic (Gromov) Wasserstein flow matching with applications to single-cell genomics** `NeurIPS 2024`
@@ -370,8 +374,13 @@ Contributions are welcome! If you spot errors or know of relevant papers/tools, 
 
     *A. H. Cheng, A. Lo, K. L. K. Lee, S. Miret, A. Aspuru-Guzik* [![Paper](https://img.shields.io/badge/Paper-DOI-555555?style=flat-square)](https://doi.org/10.48550/arXiv.2412.12540) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aspuru-guzik-group/stiefelFM), 2024
 
+5. **Template-Guided 3D Molecular Pose Generation via Flow Matching and Differentiable Optimization** `NeurIPS 2025`
 
-## Protein Generation
+    *Noémie Bergues, Arthur Carré, Paul Join-Lambert, Brice Hoffmann, Arnaud Blondel, Hamza Tajmouati* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.06305), 2025
+
+6. **Prior-Guided Flow Matching for Target-Aware Molecule Design with Learnable Atom Number** `NeurIPS 2025`
+
+    *Jingyuan Zhou, Hao Qian, Shikui Tu, Lei Xu* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2509.01486), 2025
 
 ### Unconditional Generation
 
@@ -503,6 +512,10 @@ Contributions are welcome! If you spot errors or know of relevant papers/tools, 
 
    *Alex Morehead, Jianlin Cheng* [![Paper](https://img.shields.io/badge/Paper-Bioinformatics-1a7f37?style=flat-square)](https://academic.oup.com/bioinformatics/article/41/Supplement_1/i198/8199366) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/BioinfoMachineLearning/FlowDock), 2025
 
+3. **ForceFM: Enhancing Protein-Ligand Predictions through Force-Guided Flow Matching** `NeurIPS 2025`
+
+   *Huanlei Guo, Song Liu, Bingyi Jing* [![Paper](https://img.shields.io/badge/Paper-NeurIPS-8a2be2?style=flat-square)](https://openreview.net/forum?id=e7HEbUVryj) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Guhuary/ForceFM), 2025
+
 ### Peptide and Antibody Generation
 
 1. **P2DFlow: A Protein Ensemble Generative Model with SE(3) Flow Matching** `JCTC 2025`
@@ -581,6 +594,10 @@ Contributions are welcome! If you spot errors or know of relevant papers/tools, 
 2. **Flow Matching for Few-Trial Neural Adaptation with Stable Latent Dynamics** `ICML 2025`
 
    *Puli Wang, Yu Qi, Yueming Wang, Gang Pan* [![Paper](https://img.shields.io/badge/Paper-OpenReview-0f9973?style=flat-square)](https://openreview.net/forum?id=nKJEAQ6JCY), 2025
+
+3. **Riemannian Flow Matching for Brain Connectivity Matrices via Pullback Geometry** `NeurIPS 2025`
+
+   *Antoine Collas, Ce Ju, Nicolas Salvy, Bertrand Thirion* [![Paper](https://img.shields.io/badge/Paper-NeurIPS-8a2be2?style=flat-square)](https://arxiv.org/abs/2505.18193) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/antoinecollas/DiffeoCFM), 2025
 
 
 ## Datasets and Software Tools
