@@ -16,6 +16,18 @@ Flow matching is an emerging framework for generative modeling. This repository 
 
 Flow Matching (FM) has recently emerged as a powerful paradigm for generative modeling, offering a flexible and scalable framework applicable across a wide range of biological domains. By constructing continuous probability trajectories between simple and complex distributions, FM provides an efficient and principled method to model high-dimensional, structured biological data while preserving structural and geometric constraints.
 
+## Contributing
+
+Contributions are welcome! If you spot errors or know of relevant papers/tools, please open an issue or submit a pull request.
+
+> **Badge tip:** Use [shields.io](https://shields.io) for consistent paper/code badges.
+> Example: `![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square)`.
+> We've created templates for different publishers:
+> - arXiv: `[![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)]`
+> - OpenReview: `[![Paper](https://img.shields.io/badge/Paper-OpenReview-0f9973?style=flat-square)]`
+> - Nature: `[![Paper](https://img.shields.io/badge/Paper-Nature-4e9a06?style=flat-square)]`
+> - NeurIPS: `[![Paper](https://img.shields.io/badge/Paper-NeurIPS-8a2be2?style=flat-square)]`
+
 ## Overview
 
 <p align="center">
@@ -26,6 +38,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
 - [Awesome-Flow-Matching-Biology](#awesome-flow-matching-biology-)
   - [Why Flow Matching for Biology?](#why-flow-matching-for-biology)
+  - [Contributing](#contributing)
   - [Overview](#overview)
   - [Contents](#contents)
   - [Flow Matching Basics](#flow-matching-basics)
@@ -66,7 +79,6 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
     - [Spatial Transcriptomics](#spatial-transcriptomics)
     - [Neural Activities](#neural-activities)
   - [Datasets and Software Tools](#datasets-and-software-tools)
-  - [Contributing](#contributing)
   - [Citations](#citations)
 
 ## Flow Matching Basics
@@ -337,6 +349,10 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
     *L. Wang, C. Cheng, Y. Liao, Y. Qu, G. Liu* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square)](https://doi.org/10.48550/arXiv.2410.18070) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/WangLuran/Guided-Flow-Matching-with-Optimal-Control), 2024
 
+6. **PropMolFlow: property-guided molecule generation with geometry-complete flow matching** `Nature Computational Science 2026`
+
+    *Cheng Zeng, Jirui Jin, Connor Ambrose, George Karypis, Mark Transtrum, Ellad B. Tadmor, Richard G. Hennig, Adrian Roitberg, Stefano Martiniani, Mingjie Liu* [![Paper](https://img.shields.io/badge/Paper-Nature-4e9a06?style=flat-square)](https://www.nature.com/articles/s43588-025-00946-y#citeas) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Liu-Group-UF/PropMolFlow), 2026
+
 ### Conditional Molecule Design and Applications
 1. **FlexSBDD: Structure-Based Drug Design with Flexible Protein Modeling** `NeurIPS 2024`
 
@@ -381,7 +397,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
     *G. Huguet, J. Vuckovic, K. Fatras, E. Thibodeau-Laufer, P. Lemos, R. Islam, C.-H. Liu, J. Rector-Brooks, T. Akhound-Sadegh, M. Bronstein, A. Tong, A. J. Bose* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.20313) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DreamFold/FoldFlow), 2024
 
-6. **Proteina: Scaling Flow-Based Protein Structure Generative Models** `arXiv 2025`
+6. **Proteina: Scaling Flow-Based Protein Structure Generative Models** `ICLR 2025 Oral`
 
     *T. Geffner, K. Didi, Z. Zhang, D. Reidenbach, Z. Cao, J. Yim, M. Geiger, C. Dallago, E. Kucukbenli, A. Vahdat, et al.* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2503.00710) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NVIDIA-Digital-Bio/proteina), 2025
 
@@ -391,7 +407,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
 8. **Atom-level enzyme active site scaffolding using RFdiffusion2** `Nature Methods 2025`
 
-    *Woody Ahern, Jason Yim, Doug Tischer, Saman Salike, Seth M. Woodbury, Donghyo Kim, Indrek Kalvet, Yakov Kipnis, Brian Coventry, Han Raut Altae-Tran, Magnus S. Bauer, Regina Barzilay, Tommi S. Jaakkola, Rohith Krishna, David Baker* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://www.nature.com/articles/s41592-025-02975-x.pdf) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RosettaCommons/RFdiffusion2/), 2025
+    *Woody Ahern, Jason Yim, Doug Tischer, Saman Salike, Seth M. Woodbury, Donghyo Kim, Indrek Kalvet, Yakov Kipnis, Brian Coventry, Han Raut Altae-Tran, Magnus S. Bauer, Regina Barzilay, Tommi S. Jaakkola, Rohith Krishna, David Baker* [![Paper](https://img.shields.io/badge/Paper-Nature-4e9a06?style=flat-square)](https://www.nature.com/articles/s41592-025-02975-x.pdf) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RosettaCommons/RFdiffusion2/), 2025
 
 
 #### Co-design Generation
@@ -442,7 +458,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
 #### Conformer Prediction
 
-1. **AlphaFold Meets Flow Matching for Generating Protein Ensembles** `arXiv 2024`
+1. **AlphaFold Meets Flow Matching for Generating Protein Ensembles** `ICML 2024`
 
    *B. Jing, B. Berger, T. Jaakkola* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2402.04845) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bjing2016/alphaflow), 2024
 
@@ -454,7 +470,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
    *J. S. Lee, P. M. Kim* [![Paper](https://img.shields.io/badge/Paper-Bioinformatics-1a7f37?style=flat-square)](https://academic.oup.com/bioinformatics/article/41/3/btaf010/7950662) [![Code](https://img.shields.io/badge/Code-GitLab-fc6d26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/mjslee0921/flowpacker), 2025
 
-4. **EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations** `arXiv 2023`
+4. **EquiformerV2: Improved Equivariant Transformer for Scaling to Higher-Degree Representations** `ICLR 2024`
 
    *Y.-L. Liao, B. Wood, A. Das, T. Smidt* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2306.12059) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/atomicarchitects/equiformer_v2), 2023
 
@@ -517,7 +533,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
    *Dominik Klein, Théo Uscidda, Fabian Theis, Marco Cuturi* [![Paper](https://img.shields.io/badge/Paper-NeurIPS-8a2be2?style=flat-square)](https://proceedings.neurips.cc/paper_files/paper/2024/file/bc46e29f91e676747c584ca181cb0ea1-Paper-Conference.pdf) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MUCDK/genot), 2024
 
-2. **CellFlow: Simulating Cellular Morphology Changes via Flow Matching** `arXiv 2025`
+2. **CellFlux: Simulating Cellular Morphology Changes via Flow Matching** `ICML 2025`
 
    *Yuhui Zhang, Yuchang Su, Chenyu Wang, Tianhong Li, Zoe Wefers, Jeffrey Nirschl, James Burgess, Daisy Ding, Alejandro Lozano, Emma Lundberg, Serena Yeung-Levy* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.09775), 2025
 
@@ -547,11 +563,11 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
 ### Spatial Transcriptomics
 
-1. **Wasserstein Flow Matching: Generative Modeling over Families of Distributions** `arXiv 2024`
+1. **Wasserstein Flow Matching: Generative Modeling over Families of Distributions** `ICML 2025`
 
-   *Doron Haviv, Aram-Alexandre Pooladian, Dana Pe’er, Brandon Amos* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2411.00698) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DoronHav/WassersteinFlowMatching), 2024
+   *Doron Haviv, Aram-Alexandre Pooladian, Dana Pe’er, Brandon Amos* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2411.00698) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DoronHav/WassersteinFlowMatching), 2025
 
-2. **Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching** `arXiv 2025`
+2. **Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching** `ICML 2025`
 
    *Tinglin Huang, Tianyu Liu, Mehrtash Babadi, Wengong Jin, Rex Ying* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2506.05361) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Graph-and-Geometric-Learning/STFlow), 2025
 
@@ -576,12 +592,6 @@ Table 5 and 6 in our survey paper [Flow Matching Meets Biology and Life Science:
 <p align="center">
     <img src="./fig/table_6.png" width="100%" style="align:center;"/>
 </p>
-
-## Contributing
-
-Contributions to this repository are welcome!
-
-If you find any error or have relevant resources, feel free to open an issue or a pull request.
 
 
 ## Citations
