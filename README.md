@@ -100,7 +100,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
       *Nikita Kornilov, Petr Mokrov, Alexander Gasnikov, Alexander Korotin* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2403.13117) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jhomanik/Optimal-Flow-Matching), 2024
 
-  2. **Improving and generalizing flow-based generative models with minibatch optimal transport** `arXiv`
+  2. **Improving and generalizing flow-based generative models with minibatch optimal transport** `TMLR`
 
       *Alexander Tong, Kilian Fatras, Nikolay Malkin, Guillaume Huguet, Yanlei Zhang, Jarrid Rector-Brooks, Guy Wolf,
   Yoshua Bengio* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2302.00482)
@@ -168,13 +168,13 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
       *Yiming Qin, Manuel Madeira, Dorina Thanou, Pascal Frossard* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.04263)
   [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manuelmlmadeira/DeFoG), 2024
 
-  6. **Flow matching with general discrete paths: A kinetic-optimal perspective** `ICLR 2025`
+  6. **Flow matching with general discrete paths: A kinetic-optimal perspective** `ICLR 2025 Oral`
 
       *Neta Shaul, Itai Gat, Marton Havasi, Daniel Severo, Anuroop Sriram, Peter Holderrieth, Brian Karrer, Yaron Lipman,
   Ricky T. Q. Chen* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2412.03487), 2024
 #### Simplex
 
-  1. **Dirichlet flow matching with applications to DNA sequence design** `arXiv`
+  1. **Dirichlet flow matching with applications to DNA sequence design** `ICML 2024`
 
       *Hannes Stark, Bowen Jing, Chenyu Wang, Gabriele Corso, Bonnie Berger, Regina Barzilay, Tommi Jaakkola*
   [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2402.05841) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HannesStark/dirichlet-flow-matching.), 2024
@@ -222,7 +222,7 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
       *Lei Gao, Zhi John Lu* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.19838) , 2024
 
-  2. **RNAFlow: RNA structure & sequence design via inverse folding-based flow matching** `arXiv`
+  2. **RNAFlow: RNA structure & sequence design via inverse folding-based flow matching** `ICML 2024`
 
       *Divya Nori, Wengong Jin* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.18768) , 2024
 
@@ -271,9 +271,9 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
    *F. Eijkelboom, G. Bartosh, C. A. Naesseth, M. Welling, J. van de Meent* [![Paper](https://img.shields.io/badge/Paper-Paper-1f6feb?style=flat-square)](http://papers.nips.cc/paper_files/paper/2024/hash/15b780350b302a1bf9a3bd273f5c15a4-Abstract-Conference.html), 2024
 
-8. **DeFoG: Discrete Flow Matching for Graph Generation** `arXiv 2024`
+8. **DeFoG: Discrete Flow Matching for Graph Generation** `ICML 2025`
 
-   *Y. Qin, M. Madeira, D. Thanou, P. Frossard* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square)](https://doi.org/10.48550/arXiv.2410.04263) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manuelmlmadeira/DeFoG), 2024
+   *Y. Qin, M. Madeira, D. Thanou, P. Frossard* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square)](https://doi.org/10.48550/arXiv.2410.04263) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manuelmlmadeira/DeFoG), 2025
 
 
 ### 3D Molecule Generation
@@ -365,9 +365,9 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 
     *J. Yim, A. Campbell, A. Y. Foong, M. Gastegger, J. Jiménez-Luna, S. Lewis, V. G. Satorras, B. S. Veeling, R. Barzilay, T. Jaakkola, F. Noé* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2310.05297) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/microsoft/protein-frame-flow), 2023
 
-2. **SE(3)-Stochastic Flow Matching for Protein Backbone Generation** `arXiv 2023`
+2. **SE(3)-Stochastic Flow Matching for Protein Backbone Generation** `ICLR 2024`
 
-    *A. J. Bose, T. Akhound-Sadegh, G. Huguet, K. Fatras, J. Rector-Brooks, C.-H. Liu, A. C. Nica, M. Korablyov, M. Bronstein, A. Tong* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2310.02391) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DreamFold/FoldFlow), 2023
+    *A. J. Bose, T. Akhound-Sadegh, G. Huguet, K. Fatras, J. Rector-Brooks, C.-H. Liu, A. C. Nica, M. Korablyov, M. Bronstein, A. Tong* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2310.02391) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DreamFold/FoldFlow), 2024
 
 3. **Robust and Reliable de novo Protein Design: A Flow-Matching-Based Protein Generative Model Achieves Remarkably High Success Rates** `bioRxiv 2025`
 
@@ -388,6 +388,10 @@ Flow Matching (FM) has recently emerged as a powerful paradigm for generative mo
 7. **ProtComposer: Compositional Protein Structure Generation with 3D Ellipsoids** `ICLR 2025`
 
     *H. Stark, B. Jing, T. Geffner, J. Yim, T. Jaakkola, A. Vahdat, K. Kreis* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2503.05025) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NVlabs/protcomposer), 2025
+
+8. **Atom-level enzyme active site scaffolding using RFdiffusion2** `Nature Methods 2025`
+
+    *Woody Ahern, Jason Yim, Doug Tischer, Saman Salike, Seth M. Woodbury, Donghyo Kim, Indrek Kalvet, Yakov Kipnis, Brian Coventry, Han Raut Altae-Tran, Magnus S. Bauer, Regina Barzilay, Tommi S. Jaakkola, Rohith Krishna, David Baker* [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://www.nature.com/articles/s41592-025-02975-x.pdf) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/RosettaCommons/RFdiffusion2/), 2025
 
 
 #### Co-design Generation
@@ -585,11 +589,15 @@ If you find any error or have relevant resources, feel free to open an issue or 
 Please cite the following paper if you find the resource helpful for your research:
 
 ```bibtex
-@article{li2025flow,
-  title={Flow Matching Meets Biology and Life Science: A Survey},
-  author={Li, Zihao and Zeng, Zhichen and Lin, Xiao and Fang, Feihao and Qu, Yanru and Xu, Zhe and Liu, Zhining and Ning, Xuying and Wei, Tianxin and Liu, Ge and Tong, Hanghang and He, Jingrui},
-  journal={arXiv preprint arXiv:2507.17731},
-  year={2025}
+@article{li2026flow,
+  title={Flow matching meets biology and life science: a survey},
+  author={Li, Zihao and Zeng, Zhichen and Lin, Xiao and Fang, Feihao and Qu, Yanru and Xu, Zhe and Liu, Zhining and Ning, Xuying and Wei, Tianxin and Liu, Ge and others},
+  journal={npj Artificial Intelligence},
+  volume={2},
+  number={1},
+  pages={17},
+  year={2026},
+  publisher={Nature Publishing Group UK London}
 }
 ```
 
