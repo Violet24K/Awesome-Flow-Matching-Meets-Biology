@@ -264,6 +264,11 @@ Contributions are welcome! If you spot errors or know of relevant papers/tools, 
       *Antonio Palma, Till Richter, Hao Zhang, Martin Lubetzki, Alexander Tong, Andrea Dittadi, Fabian J. Theis*
   [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2407.11734), 2025
 
+  4. **SAVE: A Generalizable Framework for Multi-Condition Single-Cell Generation with Gene Block Attention** `ICLR 2026`
+
+      *Jiahao Li, Jiayi Dong, Peng Ye, Xiaochi Zhou, Haohai Lu, Fei Wang*
+  [![Paper](https://img.shields.io/badge/Paper-OpenReview-0f9973?style=flat-square)](https://openreview.net/forum?id=l7QEoK4uDP) [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2604.16776) [![Code](https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/fdu-wangfeilab/sc-save), 2026
+
 ### Antibody Sequence
 
 4. **IgFlow: Flow Matching for de novo Antibody Design** `NeurIPS 2024`
